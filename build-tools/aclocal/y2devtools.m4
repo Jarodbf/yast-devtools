@@ -11,7 +11,7 @@ if test -f /etc/xml/catalog; then
         CAT_ENTRY_START='<!--'
         CAT_ENTRY_END='-->'
 fi
-for i in /usr/share/sgml/docbook/stylesheet/xsl/nwalsh /usr/share/sgml/docbook/xsl-stylesheets /usr/share/xml/docbook/stylesheet/nwalsh/current; do
+for i in /usr/share/sgml/docbook/stylesheet/xsl/nwalsh /usr/share/sgml/docbook/xsl-stylesheets /usr/share/xml/docbook/stylesheet/nwalsh/current /usr/share/xml/docbook/stylesheet/docbook-xsl; do
         if test -d "$i"; then
                 DOCBOOK_ROOT=$i
         fi
